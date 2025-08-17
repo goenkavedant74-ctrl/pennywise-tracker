@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  color: #222;
+}
+header {
+  padding: 20px;
+  text-align: center;
+  color: white;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+.card {
+  background: rgba(255,255,255,0.9);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  padding: 20px;
+  margin: 15px;
+  width: 90%;
+  max-width: 500px;
+}
+input, select, button, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+button {
+  background: linear-gradient(135deg, #f6d365, #fda085);
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  opacity: 0.85;
+}
+.transaction-list {
+  max-height: 300px;
+  overflow-y: auto;
+}
+.transaction {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+.transaction.credit { color: green; }
+.transaction.debit { color: red; }
+.summary {
+  display: flex;
+  justify-content: space-around;
+  padding: 15px;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+.summary div {
+  flex: 1;
+  text-align: center;
+}
